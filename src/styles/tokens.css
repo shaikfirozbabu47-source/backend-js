@@ -1,0 +1,90 @@
+/*
+ * Design tokens for BackendJS Academy.
+ * Neutral zinc surfaces, subtle 1px borders, and restrained accent colors
+ * tuned for comfortable long-form technical reading in light and dark modes.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-page: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-subtle: #f4f4f5;
+  --bg-hover: #e4e4e7;
+  --bg-code: #f4f4f5;
+
+  /* Text */
+  --text-primary: #09090b;
+  --text-secondary: #3f3f46;
+  --text-muted: #71717a;
+
+  /* Borders */
+  --border-subtle: #e4e4e7;
+  --border-strong: #d4d4d8;
+
+  /* Accent */
+  --accent: #059669;
+  --accent-hover: #047857;
+  --accent-subtle: rgba(5, 150, 105, 0.08);
+  --accent-text: #047857;
+  --accent-fg: #ffffff;
+
+  /* Layout & Spacing */
+  --header-height: 3.5rem;
+  --sidebar-width: 16rem;
+  --toc-width: 14rem;
+  --container-max: 84rem;
+  --content-max: 48rem;
+
+  /* Radii */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+
+  /* Syntax Highlighting (Light) */
+  --syntax-comment: #6b7280;
+  --syntax-punctuation: #52525b;
+  --syntax-keyword: #9333ea;
+  --syntax-string: #047857;
+  --syntax-number: #b45309;
+  --syntax-function: #0369a1;
+  --syntax-operator: #0f766e;
+  --syntax-variable: #be123c;
+}
+
+.dark {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-page: #09090b;
+  --bg-surface: #111113;
+  --bg-subtle: #18181b;
+  --bg-hover: #27272a;
+  --bg-code: #18181b;
+
+  /* Text */
+  --text-primary: #fafafa;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+
+  /* Borders */
+  --border-subtle: #27272a;
+  --border-strong: #3f3f46;
+
+  /* Accent */
+  --accent: #10b981;
+  --accent-hover: #34d399;
+  --accent-subtle: rgba(16, 185, 129, 0.12);
+  --accent-text: #34d399;
+  --accent-fg: #09090b;
+
+  /* Syntax Highlighting (Dark) */
+  --syntax-comment: #71717a;
+  --syntax-punctuation: #a1a1aa;
+  --syntax-keyword: #c084fc;
+  --syntax-string: #34d399;
+  --syntax-number: #fbbf24;
+  --syntax-function: #38bdf8;
+  --syntax-operator: #2dd4bf;
+  --syntax-variable: #fb7185;
+}
